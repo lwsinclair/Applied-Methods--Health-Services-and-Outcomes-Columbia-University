@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hw1_beam_radiation",
+  "source_file": "tnh2115_hw1-2.sas",
+  "source_blob_sha": "f2ff0014189c7685b6aa66e67ac341d2312a03e0",
+  "source_commit": "9b346f21a2289475696d5c5782b137961ecfd303",
+  "tier": "real_data",
+  "notes": "HW1: epidemiology of beam radiation and endometrial cancer mortality. PROC FORMAT + PROC FREQ (one-way and two-way) + relative risk + PROC LOGISTIC. Libname A replaced by inline datalines with 30-row mock sample matching the dataset structure."
+}

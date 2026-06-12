@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_hw2_vlbw_logistic",
+  "source_file": "tnh2115_HW2.sas",
+  "source_blob_sha": "aa9da1044bb32e04fa312fea2b891e9f6fa53550",
+  "source_commit": "9b346f21a2289475696d5c5782b137961ecfd303",
+  "tier": "real_data",
+  "notes": "HW2: multivariable logistic regression model building for IVH and neonatal death in VLBW infants. Includes univariate screens, candidate model, stepwise variable removal, and final parsimonious model. Libname A replaced by inline datalines with 30-row mock VLBW sample."
+}

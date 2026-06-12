@@ -1,0 +1,387 @@
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is ivh2='1'     
+
+Ordered Value  ivh2      Total Frequency
+-------------  --------  ---------------
+            1  0                      17
+            2  1                      13
+
+    Class Level Information     
+
+Class           Levels  Values  
+------------  --------  --------
+pneumo               2  0 1     
+inout_new            2  1 2     
+twin                 2  0 1     
+delivery_new         2  1 2     
+bwt_cat              4  1 2 3 4 
+gest_cat             4  1 2 3 4 
+
+                                    
+------------------------------------
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: ivh2
+
+Criterion     Value
+---------  --------
+AIC          39.682
+-2 Log L     17.682
+SC           55.096
+
+             Analysis of Maximum Likelihood Estimates              
+
+Parameter     Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------------  ---------------  ----------
+Intercept       2.0192          1.8310           1.2161      0.2701
+pneumo          0.1837          1.3090           0.0197      0.8884
+inout_new      -1.7627          1.6309           1.1681      0.2798
+bwt_cat        -1.3096          2.8100           0.2172      0.6412
+bwt_cat        -0.6826          4.1493           0.0271      0.8693
+bwt_cat        -0.2473          5.0365           0.0024      0.9608
+gest_cat       -2.8239          2.9318           0.9278      0.3354
+gest_cat       -3.5309          4.3858           0.6482      0.4208
+gest_cat       -3.5309          5.1192           0.4757      0.4904
+twin            0.1784          1.9786           0.0081      0.9281
+delivery_new    0.3888          1.0941           0.1263      0.7223
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+    5.5204         8      0.7008
+
+                       Odds Ratio Estimates                       
+
+Effect        Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+------------  --------------  -----------------  -----------------
+pneumo                 1.202              0.092             15.632
+inout_new              0.172              0.007              4.195
+bwt_cat                0.270              0.001             66.552
+bwt_cat                0.505              0.000           1719.773
+bwt_cat                0.781              0.000          15124.849
+gest_cat               0.059              0.000             18.583
+gest_cat               0.029              0.000            158.389
+gest_cat               0.029              0.000            666.886
+twin                   1.195              0.025             57.773
+delivery_new           1.475              0.173             12.593
+
+
+  Obs  DEAD  IVH2  PNEUMO  DELIVERY_NEW  TWIN  INOUT_NEW  BWT  GEST  BWT_CAT  GEST_CAT  PROPENSITY_SCORE
+-----  ----  ----  ------  ------------  ----  ---------  ---  ----  -------  --------  ----------------
+    1     0     1       0             2     0          1  890    27        2         1          0.749967
+    2     0     1       1             1     0          2  750    26        1         1          0.608328
+    3     0     1       0             2     0          1  820    27        1         1          0.917439
+    4     1     1       1             1     0          2  620    24        1         1          0.608328
+    5     1     1       0             2     0          2  680    25        1         1          0.655972
+
+... more observations (showing 5)
+
+  Obs  DEAD  IVH2  PNEUMO  DELIVERY_NEW  TWIN  INOUT_NEW   BWT  GEST  BWT_CAT  GEST_CAT  PROPENSITY_SCORE
+-----  ----  ----  ------  ------------  ----  ---------  ----  ----  -------  --------  ----------------
+    1     0     0       0             2     0          1  1250    30        3         3          0.141193
+    2     0     0       0             1     0          1  1100    29        2         2          0.107712
+    3     0     0       0             2     1          1   980    28        2         2          0.175511
+    4     0     0       1             1     0          1  1050    29        2         2          0.126684
+    5     0     0       0             2     0          1  1350    31        4         3          0.202591
+
+... more observations (showing 5)
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is ivh2='1'     
+
+Ordered Value  ivh2      Total Frequency
+-------------  --------  ---------------
+            1  0                      17
+            2  1                      13
+
+   Class Level Information   
+
+Class        Levels  Values  
+---------  --------  --------
+pneumo            2  0 1     
+inout_new         2  1 2     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: ivh2
+
+Criterion     Value
+---------  --------
+AIC          24.440
+-2 Log L     14.440
+SC           31.446
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    6.3584          2.8809           4.8714      0.0273
+pneumo       0.1338          1.2060           0.0123      0.9116
+inout_new   -1.6406          1.4928           1.2078      0.2718
+bwt_cat      0.2298          2.4850           0.0086      0.9263
+gest_cat    -4.4559          3.1442           2.0084      0.1564
+
+                     Odds Ratio Estimates                      
+
+Effect     Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------  --------------  -----------------  -----------------
+pneumo              1.143              0.108             12.154
+inout_new           0.194              0.010              3.615
+bwt_cat             1.258              0.010            164.064
+gest_cat            0.012              0.000              5.510
+
+                                                   The FREQ Procedure
+
+Controlling for pneumo=0
+
+Table of delivery_new by twin
+
+delivery_new |         0 |         1 |      Total
+-------------+-----------+-----------+-----------
+1            |         6 |         2 |          9
+             |     27.09 |      8.97 |      36.06
+             |     75.13 |     24.87 |     100.00
+             |     33.23 |     48.59 |      36.06
+-------------+-----------+-----------+-----------
+2            |        13 |         2 |         16
+             |     54.45 |      9.49 |      63.94
+             |     85.16 |     14.84 |     100.00
+             |     66.77 |     51.41 |      63.94
+-------------+-----------+-----------+-----------
+Total        |        20 |         4 |         25
+
+Statistics for Table of delivery_new by twin
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  1       0.3913       0.5316
+Likelihood Ratio Chi-Square                 1       0.3804       0.5374
+Fisher's Exact Test                                              0.6012
+
+
+Controlling for pneumo=1
+
+Table of delivery_new by twin
+
+delivery_new |         0 |         1 |      Total
+-------------+-----------+-----------+-----------
+1            |        10 |         0 |         10
+             |     65.16 |      0.00 |      65.16
+             |    100.00 |      0.00 |     100.00
+             |     65.16 |      0.00 |      65.16
+-------------+-----------+-----------+-----------
+2            |         5 |         0 |          5
+             |     34.84 |      0.00 |      34.84
+             |    100.00 |      0.00 |     100.00
+             |     34.84 |      0.00 |      34.84
+-------------+-----------+-----------+-----------
+Total        |        16 |         0 |         16
+
+Statistics for Table of delivery_new by twin
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  1       0.0000       1.0000
+Likelihood Ratio Chi-Square                 1       0.0000       1.0000
+Fisher's Exact Test                                              1.0000
+
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Observations         30
+  Number of Events                8
+  Number of Non-Events           22
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         26.1257
+  AIC                       32.1257
+  SC                        36.3293
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|
+----------------------------------------------------------------------------
+Intercept                  -0.602145  9120331.659914     -0.0000      1.0000
+IVH2_0.0                   -1.503488  14090844.182972     -0.0000      1.0000
+IVH2_1.0                    0.895995                                        
+----------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+IVH2_0.0                      0.2224
+IVH2_1.0                      2.4498
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      63.6
+  Percent Discordant       3.4
+  c Statistic           0.8011
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : Predicted Probability
+
+        PS_PRED_RANK  ivh2              N Obs           Mean        Std Dev        Minimum        Maximum
+        -------------------------------------------------------------------------------------------------
+        0             0                     5      0.1171518      0.0093447      0.1077120      0.1266840
+        1             0                     6      0.1526615      0.0140383      0.1411930      0.1755110
+        2             0                     5      0.3654666      0.2029136      0.2025910      0.6083280
+        2             1                     3      0.6083280      0.0000000      0.6083280      0.6083280
+        3             0                     1      0.6961700              .      0.6961700      0.6961700
+        3             1                     4      0.6895202      0.0445309      0.6559720      0.7499670
+        4             1                     6      0.9139460      0.0115404      0.9005140      0.9303310
+        -------------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Table of IVH2 by PS_PRED_RANK
+
+IVH2 |         0 |         1 |         2 |         3 |         4 |      Total
+-----+-----------+-----------+-----------+-----------+-----------+-----------
+0    |         5 |         6 |         5 |         1 |         0 |         17
+-----+-----------+-----------+-----------+-----------+-----------+-----------
+1    |         0 |         0 |         3 |         4 |         6 |         13
+-----+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         5 |         6 |         8 |         5 |         6 |         30
+
+                                                   The FREQ Procedure
+
+Controlling for PS_PRED_RANK=0
+
+Table of DEAD by IVH2
+
+DEAD |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+0    |         5 |         0 |          5
+-----+-----------+-----------+-----------
+1    |         0 |         0 |          0
+-----+-----------+-----------+-----------
+Total |         5 |         0 |          5
+
+
+Controlling for PS_PRED_RANK=1
+
+Table of DEAD by IVH2
+
+DEAD |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+0    |         6 |         0 |          6
+-----+-----------+-----------+-----------
+1    |         0 |         0 |          0
+-----+-----------+-----------+-----------
+Total |         6 |         0 |          6
+
+
+Controlling for PS_PRED_RANK=2
+
+Table of DEAD by IVH2
+
+DEAD |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+0    |         4 |         1 |          5
+-----+-----------+-----------+-----------
+1    |         1 |         2 |          3
+-----+-----------+-----------+-----------
+Total |         5 |         3 |          8
+
+
+Controlling for PS_PRED_RANK=3
+
+Table of DEAD by IVH2
+
+DEAD |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+0    |         1 |         1 |          2
+-----+-----------+-----------+-----------
+1    |         0 |         3 |          3
+-----+-----------+-----------+-----------
+Total |         1 |         4 |          5
+
+
+Controlling for PS_PRED_RANK=4
+
+Table of DEAD by IVH2
+
+DEAD |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+0    |         0 |         4 |          4
+-----+-----------+-----------+-----------
+1    |         0 |         2 |          2
+-----+-----------+-----------+-----------
+Total |         0 |         6 |          6
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+ivh2             2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          31.499
+-2 Log L     25.499
+SC           35.703
+
+               Analysis of Maximum Likelihood Estimates                
+
+Parameter         Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------------  --------  --------------  ---------------  ----------
+Intercept          -2.5966          1.2724           4.1641      0.0413
+ivh2                3.3547          2.2628           2.1980      0.1382
+propensity_score   -0.7794          3.4572           0.0508      0.8216
+
+                           Odds Ratio Estimates                            
+
+Effect                 Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------------------  --------------  -----------------  -----------------
+ivh2                           28.637              0.340           2415.347
+Predicted Probability           0.459              0.001            402.028
+

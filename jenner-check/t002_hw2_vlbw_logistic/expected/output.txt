@@ -1,0 +1,569 @@
+                                                   The FREQ Procedure
+
+                       Cumulative
+pneumo    Frequency    Frequency
+------------------------------------
+0                20           20
+1                10           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           3.3333
+DF                                        1
+Pr > ChiSq                           0.0679
+
+                             Cumulative
+delivery_new    Frequency    Frequency
+------------------------------------------
+1                      14           14
+2                      16           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           0.1333
+DF                                        1
+Pr > ChiSq                           0.7150
+
+                     Cumulative
+twin    Frequency    Frequency
+----------------------------------
+0              26           26
+1               4           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                          16.1333
+DF                                        1
+Pr > ChiSq                           0.0001
+
+                          Cumulative
+inout_new    Frequency    Frequency
+---------------------------------------
+1                   21           21
+2                    9           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           4.8000
+DF                                        1
+Pr > ChiSq                           0.0285
+
+                     Cumulative
+ivh2    Frequency    Frequency
+----------------------------------
+0              17           17
+1              13           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           0.5333
+DF                                        1
+Pr > ChiSq                           0.4652
+
+                       Cumulative
+pneumo    Frequency    Frequency
+------------------------------------
+0                20           20
+1                10           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           3.3333
+DF                                        1
+Pr > ChiSq                           0.0679
+
+                             Cumulative
+delivery_new    Frequency    Frequency
+------------------------------------------
+1                      14           14
+2                      16           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           0.1333
+DF                                        1
+Pr > ChiSq                           0.7150
+
+                     Cumulative
+twin    Frequency    Frequency
+----------------------------------
+0              26           26
+1               4           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                          16.1333
+DF                                        1
+Pr > ChiSq                           0.0001
+
+                          Cumulative
+inout_new    Frequency    Frequency
+---------------------------------------
+1                   21           21
+2                    9           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           4.8000
+DF                                        1
+Pr > ChiSq                           0.0285
+
+                     Cumulative
+dead    Frequency    Frequency
+----------------------------------
+0              22           22
+1               8           30
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           6.5333
+DF                                        1
+Pr > ChiSq                           0.0106
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+ivh2             2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          29.551
+-2 Log L     25.551
+SC           32.354
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -2.7726          1.0308           7.2351      0.0071
+ivh2         2.9267          1.1713           6.2432      0.0125
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+ivh2              18.667              1.879            185.399
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          29.551
+-2 Log L     25.551
+SC           32.354
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -2.7726          1.0308           7.2351      0.0071
+ivh2         2.9267          1.1713           6.2432      0.0125
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+ivh2              18.667              1.879            185.399
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          34.771
+-2 Log L     30.771
+SC           37.574
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -1.7346          0.6262           7.6725      0.0056
+pneumo       1.7346          0.8900           3.7983      0.0513
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+pneumo             5.667              0.990             32.428
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC           7.956
+-2 Log L      3.956
+SC           10.758
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   52.1493         45.4596           1.3160      0.2513
+bwt         -0.0737          0.0646           1.3034      0.2536
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+bwt                0.929              0.818              1.054
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC           9.685
+-2 Log L      5.685
+SC           12.488
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   49.3331         23.2661           4.4960      0.0340
+gest        -1.9618          0.9208           4.5389      0.0331
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+gest               0.141              0.023              0.855
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+   Class Level Information   
+
+Class        Levels  Values  
+---------  --------  --------
+ivh2              2  0 1     
+pneumo            2  0 1     
+inout_new         2  1 2     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          17.982
+-2 Log L      5.982
+SC           26.389
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   63.0087         32.3303           3.7982      0.0513
+ivh2         3.2588          2.6085           1.5608      0.2116
+pneumo      -0.1912          1.5909           0.0144      0.9044
+inout_new    3.0739          1.9784           2.4140      0.1203
+bwt          0.0381          0.0235           2.6277      0.1050
+gest        -3.7789          2.0204           3.4984      0.0614
+
+                     Odds Ratio Estimates                      
+
+Effect     Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------  --------------  -----------------  -----------------
+ivh2               26.019              0.157           4321.911
+pneumo              0.826              0.037             18.671
+inout_new          21.626              0.448           1044.697
+bwt                 1.039              0.992              1.088
+gest                0.023              0.000              1.198
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+ivh2             2  0 1     
+pneumo           2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          15.975
+-2 Log L      5.975
+SC           22.981
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   71.1703         44.1945           2.5933      0.1073
+ivh2        -1.8624          2.7678           0.4528      0.5010
+pneumo      -2.1926          2.1513           1.0388      0.3081
+bwt          0.0137          0.0236           0.3387      0.5606
+gest        -3.1048          2.3081           1.8095      0.1786
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+ivh2               0.155              0.001             35.249
+pneumo             0.112              0.002              7.568
+bwt                1.014              0.968              1.062
+gest               0.045              0.000              4.133
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+    Class Level Information     
+
+Class           Levels  Values  
+------------  --------  --------
+ivh2                 2  0 1     
+pneumo               2  0 1     
+delivery_new         2  1 2     
+twin                 2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          22.186
+-2 Log L      8.186
+SC           31.994
+
+             Analysis of Maximum Likelihood Estimates              
+
+Parameter     Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------------  ---------------  ----------
+Intercept      59.4114         36.0840           2.7109      0.0997
+ivh2           -1.1824          2.6349           0.2014      0.6536
+pneumo         -2.0341          2.1144           0.9255      0.3360
+bwt             0.0143          0.0188           0.5773      0.4474
+gest           -2.6645          1.8808           2.0071      0.1566
+delivery_new   -0.6579          1.6072           0.1676      0.6823
+twin           -0.7449          2.4085           0.0957      0.7571
+
+                       Odds Ratio Estimates                       
+
+Effect        Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+------------  --------------  -----------------  -----------------
+ivh2                   0.307              0.002             53.623
+pneumo                 0.131              0.002              8.249
+delivery_new           0.518              0.022             12.086
+twin                   0.475              0.004             53.284
+bwt                    1.014              0.978              1.053
+gest                   0.070              0.002              2.778
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is dead='1'     
+
+Ordered Value  dead      Total Frequency
+-------------  --------  ---------------
+            1  0                      22
+            2  1                       8
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+ivh2             2  0 1     
+pneumo           2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: dead
+
+Criterion     Value
+---------  --------
+AIC          15.975
+-2 Log L      5.975
+SC           22.981
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   71.1703         44.1945           2.5933      0.1073
+ivh2        -1.8624          2.7678           0.4528      0.5010
+pneumo      -2.1926          2.1513           1.0388      0.3081
+bwt          0.0137          0.0236           0.3387      0.5606
+gest        -3.1048          2.3081           1.8095      0.1786
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+ivh2               0.155              0.001             35.249
+pneumo             0.112              0.002              7.568
+bwt                1.014              0.968              1.062
+gest               0.045              0.000              4.133
+

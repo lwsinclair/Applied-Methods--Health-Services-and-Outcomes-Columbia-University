@@ -1,0 +1,86 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA hw2_vlbw
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote hw2_vlbw (30 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hw2_vlbw_2
+
+
+NOTE: Read 30 rows from hw2_vlbw.
+NOTE: Wrote hw2_vlbw_2 (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=hw2_vlbw_2
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset ps_no_interaction written with 30 observations.
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PRINT data=ps_no_interaction
+
+NOTE: PROC PRINT completed: 5 observations printed, 11 variables
+NOTE: PROC PRINT data=ps_no_interaction
+
+NOTE: PROC PRINT completed: 5 observations printed, 11 variables
+NOTE: PROC LOGISTIC data=hw2_vlbw_2
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset ps_any2b_interaction written with 30 observations.
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA ps_iptw
+
+
+NOTE: Read 30 rows from ps_no_interaction.
+NOTE: Wrote ps_iptw (30 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_pneumo_delivery_new.spec.json
+NOTE: ODS plot written: freq_mosaic_delivery_new_twin.spec.json
+NOTE: ODS plot written: freq_mosaic_twin_inout_new.spec.json
+NOTE: ODS plot written: freq_mosaic_inout_new_gest_cat.spec.json
+NOTE: ODS plot written: freq_mosaic_gest_cat_bwt_cat.spec.json
+NOTE: ODS plot written: freq_mosaic_bwt_cat_ivh2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SURVEYLOGISTIC data=ps_iptw
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC SURVEYLOGISTIC completed.
+NOTE: PROC RANK data=ps_no_interaction out=Some("ps_no_interaction_stra5") groups=5
+
+
+NOTE: Read 30 rows from /tmp/work/work/fe8f8478-3a16-4266-b7e3-2c6be8b553ad/ps_no_interaction.avro.
+NOTE: Wrote /tmp/work/work/fe8f8478-3a16-4266-b7e3-2c6be8b553ad/ps_no_interaction_stra5.avro (30 rows, 12 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_ivh2_ps_pred_rank.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_ps_pred_rank_dead.spec.json
+NOTE: ODS plot written: freq_mosaic_dead_ivh2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC LOGISTIC data=ps_no_interaction
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json

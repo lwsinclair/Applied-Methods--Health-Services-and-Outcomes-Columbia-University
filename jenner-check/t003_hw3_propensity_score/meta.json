@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_hw3_propensity_score",
+  "source_file": "tnh2115_HW3-2.sas",
+  "source_blob_sha": "f68f91d8d69a33ae5e2e96568bbc3cedbf6b10df",
+  "source_commit": "9b346f21a2289475696d5c5782b137961ecfd303",
+  "tier": "real_data",
+  "notes": "HW3: propensity score methods for causal inference (PS logistic model, IPTW, PS stratification, PS regression covariate adjustment). External macros %GREEDMTCH and %stddiff omitted (external dependency); interaction term model replaced with main-effects equivalent; strata logistic removed (insufficient data per stratum). Libname A replaced by inline datalines."
+}
